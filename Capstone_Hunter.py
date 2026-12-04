@@ -8,7 +8,7 @@
  2. Is there a seasonal pattern? Which months are strongest vs the annual average?
  3. Which region has the highest average order value, and is it more orders or higher spend per order?
 
-AI Disclosure: [I used AI to help write and correct the code, check that my repo was visible and that I met all assignment requirements, as well to help walk me through publishing my video to youtube.]
+AI Disclosure: I used AI to help write and correct the code, check that my repo was visible and that I met all assignment requirements, as well to help walk me through publishing my video to youtube.
 """
 
 import os
@@ -111,6 +111,8 @@ plt.xlabel("Product Category")
 plt.ylabel("Revenue ($)")
 plt.xticks(rotation=45, ha="right")
 save_chart("q1_category_region.png")
+# Finding: Electronics led every region and generated $803,716 (40.7% of known-region revenue), with the West alone accounting for $314,789—showing that overall sales rely heavily on Electronics and especially West Coast demand.
+
 
 # ── 6. BUSINESS QUESTION 2 ────────────────────────────────────
 # Q2: Is there a seasonal pattern? Which months are strongest vs the annual average?
@@ -128,6 +130,8 @@ plt.xlabel("Month (1 = January)")
 plt.ylabel("Revenue ($)")
 plt.legend()
 save_chart("q2_monthly_seasonality.png")
+# Finding: Monthly revenue averaged about $168,927 and peaked in December at $216,243 (+28.0% above average) versus a January low of $123,577 (-26.8%), showing strong Q4 holiday momentum after a slow start to the year.
+
 
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 # Q3: Which region has the highest average order value, and is it more orders or higher spend per order?
@@ -144,6 +148,8 @@ plt.title("Average Order Value by Region")
 plt.xlabel("Average Order Value ($)")
 plt.ylabel("Region")
 save_chart("q3_region_aov.png")
+# Finding: The West had the highest average order value at $482.75—driven primarily by a higher average unit price ($230.50) rather than order volume or quantity per order, meaning customers there buy pricier items per transaction.
+
 
 # ── 8. SAVE CLEAN DATA ────────────────────────────────────────
 df.to_csv("data/clean_data.csv", index=False)
