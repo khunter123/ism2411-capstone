@@ -1,16 +1,15 @@
+"""
+ ISM2411 Capstone — Retail Store Sales Analysis
+ Author: Hunter
+ Date: 2026-12-04
 
-# ISM2411 Capstone — Retail Store Sales Analysis
-# Author: Hunter
-# Date: 2026-12-03
-#
-# Business Questions:
-# 1. Which product category drove the most revenue, and was that consistent across all four regions?
-# 2. Is there a seasonal pattern? Which months are strongest vs the annual average?
-# 3. Which region has the highest average order value, and is it more orders or higher spend per order?
-#
-# AI Disclosure: [EDIT: e.g., used AI to help write the data cleaning code and
-# chart formatting boilerplate. Business questions, analysis, interpretation,
-# report and video are my own.]
+ Business Questions:
+ 1. Which product category drove the most revenue, and was that consistent across all four regions?
+ 2. Is there a seasonal pattern? Which months are strongest vs the annual average?
+ 3. Which region has the highest average order value, and is it more orders or higher spend per order?
+
+AI Disclosure: [I used AI to help write and correct the code, check that my repo was visible and that I met all assignment requirements, as well to help walk me through publishing my video to youtube.]
+"""
 
 import os
 import pandas as pd
